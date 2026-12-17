@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-16T16:10:00.807613+05:30",
+  "generated_at": "2026-12-17T09:29:20.023956+05:30",
   "hours": [
     {
-      "valid_time": "2026-12-16T15:00",
-      "file": "grid_2026121615.json"
+      "valid_time": "2026-12-17T08:00",
+      "file": "grid_2026121708.json"
     },
     {
-      "valid_time": "2026-12-16T16:00",
-      "file": "grid_2026121616.json"
+      "valid_time": "2026-12-17T09:00",
+      "file": "grid_2026121709.json"
     },
     {
-      "valid_time": "2026-12-16T17:00",
-      "file": "grid_2026121617.json"
+      "valid_time": "2026-12-17T10:00",
+      "file": "grid_2026121710.json"
     },
     {
-      "valid_time": "2026-12-16T18:00",
-      "file": "grid_2026121618.json"
+      "valid_time": "2026-12-17T11:00",
+      "file": "grid_2026121711.json"
     },
     {
-      "valid_time": "2026-12-16T19:00",
-      "file": "grid_2026121619.json"
+      "valid_time": "2026-12-17T12:00",
+      "file": "grid_2026121712.json"
     },
     {
-      "valid_time": "2026-12-16T20:00",
-      "file": "grid_2026121620.json"
+      "valid_time": "2026-12-17T13:00",
+      "file": "grid_2026121713.json"
     },
     {
-      "valid_time": "2026-12-16T21:00",
-      "file": "grid_2026121621.json"
+      "valid_time": "2026-12-17T14:00",
+      "file": "grid_2026121714.json"
     },
     {
-      "valid_time": "2026-12-16T22:00",
-      "file": "grid_2026121622.json"
+      "valid_time": "2026-12-17T15:00",
+      "file": "grid_2026121715.json"
     },
     {
-      "valid_time": "2026-12-16T23:00",
-      "file": "grid_2026121623.json"
+      "valid_time": "2026-12-17T16:00",
+      "file": "grid_2026121716.json"
     },
     {
-      "valid_time": "2026-12-17T00:00",
-      "file": "grid_2026121700.json"
+      "valid_time": "2026-12-17T17:00",
+      "file": "grid_2026121717.json"
     },
     {
-      "valid_time": "2026-12-17T01:00",
-      "file": "grid_2026121701.json"
+      "valid_time": "2026-12-17T18:00",
+      "file": "grid_2026121718.json"
     },
     {
-      "valid_time": "2026-12-17T02:00",
-      "file": "grid_2026121702.json"
+      "valid_time": "2026-12-17T19:00",
+      "file": "grid_2026121719.json"
     }
   ]
 }
