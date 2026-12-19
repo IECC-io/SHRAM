@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-19T16:46:34.688767+05:30",
+  "generated_at": "2026-12-19T21:49:16.809506+05:30",
   "hours": [
-    {
-      "valid_time": "2026-12-19T16:00",
-      "file": "grid_2026121916.json"
-    },
-    {
-      "valid_time": "2026-12-19T17:00",
-      "file": "grid_2026121917.json"
-    },
-    {
-      "valid_time": "2026-12-19T18:00",
-      "file": "grid_2026121918.json"
-    },
-    {
-      "valid_time": "2026-12-19T19:00",
-      "file": "grid_2026121919.json"
-    },
-    {
-      "valid_time": "2026-12-19T20:00",
-      "file": "grid_2026121920.json"
-    },
     {
       "valid_time": "2026-12-19T21:00",
       "file": "grid_2026121921.json"
@@ -48,6 +28,26 @@
     {
       "valid_time": "2026-12-20T03:00",
       "file": "grid_2026122003.json"
+    },
+    {
+      "valid_time": "2026-12-20T04:00",
+      "file": "grid_2026122004.json"
+    },
+    {
+      "valid_time": "2026-12-20T05:00",
+      "file": "grid_2026122005.json"
+    },
+    {
+      "valid_time": "2026-12-20T06:00",
+      "file": "grid_2026122006.json"
+    },
+    {
+      "valid_time": "2026-12-20T07:00",
+      "file": "grid_2026122007.json"
+    },
+    {
+      "valid_time": "2026-12-20T08:00",
+      "file": "grid_2026122008.json"
     }
   ]
 }
